@@ -1,4 +1,4 @@
-# opine-ui
+# Opine-ui
 
 Reusable, customizable React UI components with monochrome architectural tokens, built-in SVG icons, zero runtime dependencies, and both **npm package** and **copy-paste CLI** workflows.
 
