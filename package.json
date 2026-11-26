@@ -1,0 +1,154 @@
+{
+  "name": "opine-ui",
+  "version": "0.1.0",
+  "description": "Reusable, customizable React UI components and copy-paste CLI with monochrome architectural design tokens and zero runtime dependencies.",
+  "keywords": [
+    "react",
+    "ui",
+    "components",
+    "design-system",
+    "popup-menu",
+    "opine-ui",
+    "typescript",
+    "monochrome",
+    "cli"
+  ],
+  "homepage": "https://github.com/RshiaRahmani/opine-ui#readme",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/RshiaRahmani/opine-ui.git"
+  },
+  "bugs": {
+    "url": "https://github.com/RshiaRahmani/opine-ui/issues"
+  },
+  "license": "MIT",
+  "author": {
+    "name": "Arshia Rahmani",
+    "email": "22207233@student.ciu.edu.tr",
+    "url": "https://github.com/RshiaRahmani"
+  },
+  "type": "module",
+  "sideEffects": [
+    "*.css"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "bin": {
+    "opine-ui": "./dist/cli.js"
+  },
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./popup-menu": {
+      "types": "./dist/popup-menu.d.ts",
+      "import": "./dist/popup-menu.js",
+      "require": "./dist/popup-menu.cjs"
+    },
+    "./pixel-button": {
+      "types": "./dist/pixel-button.d.ts",
+      "import": "./dist/pixel-button.js",
+      "require": "./dist/pixel-button.cjs"
+    },
+    "./command-input": {
+      "types": "./dist/command-input.d.ts",
+      "import": "./dist/command-input.js",
+      "require": "./dist/command-input.cjs"
+    },
+    "./arch-card": {
+      "types": "./dist/arch-card.d.ts",
+      "import": "./dist/arch-card.js",
+      "require": "./dist/arch-card.cjs"
+    },
+    "./mono-badge": {
+      "types": "./dist/mono-badge.d.ts",
+      "import": "./dist/mono-badge.js",
+      "require": "./dist/mono-badge.cjs"
+    },
+    "./icons": {
+      "types": "./dist/icons.d.ts",
+      "import": "./dist/icons.js",
+      "require": "./dist/icons.cjs"
+    },
+    "./styles.css": {
+      "types": "./dist/styles.css.d.ts",
+      "default": "./dist/styles.css"
+    },
+    "./tokens.css": {
+      "types": "./dist/tokens.css.d.ts",
+      "default": "./dist/tokens.css"
+    },
+    "./popup-menu.css": {
+      "types": "./dist/styles/popup-menu.css.d.ts",
+      "default": "./dist/styles/popup-menu.css"
+    },
+    "./pixel-button.css": {
+      "types": "./dist/styles/pixel-button.css.d.ts",
+      "default": "./dist/styles/pixel-button.css"
+    },
+    "./command-input.css": {
+      "types": "./dist/styles/command-input.css.d.ts",
+      "default": "./dist/styles/command-input.css"
+    },
+    "./arch-card.css": {
+      "types": "./dist/styles/arch-card.css.d.ts",
+      "default": "./dist/styles/arch-card.css"
+    },
+    "./mono-badge.css": {
+      "types": "./dist/styles/mono-badge.css.d.ts",
+      "default": "./dist/styles/mono-badge.css"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "registry",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build:registry": "node scripts/build-registry.mjs",
+    "build:css": "node scripts/build-css.mjs",
+    "build": "npm run build:registry && tsup && npm run build:css",
+    "dev": "tsup --watch",
+    "typecheck": "tsc --noEmit",
+    "lint": "eslint .",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "verify": "npm run typecheck && npm run lint && npm run build && npm test",
+    "prepublishOnly": "npm run verify"
+  },
+  "peerDependencies": {
+    "react": ">=18.0.0",
+    "react-dom": ">=18.0.0"
+  },
+  "devDependencies": {
+    "@eslint/js": "^9.36.0",
+    "@testing-library/jest-dom": "^6.6.3",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/node": "^22.15.3",
+    "@types/react": "^19.1.13",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^5.0.4",
+    "eslint": "^9.36.0",
+    "eslint-plugin-react-hooks": "^5.2.0",
+    "globals": "^16.4.0",
+    "jsdom": "^26.1.0",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1",
+    "tsup": "^8.5.0",
+    "typescript": "~5.9.2",
+    "typescript-eslint": "^8.44.0",
+    "vitest": "^3.2.4"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "publishConfig": {
+    "access": "public"
+  }
+}

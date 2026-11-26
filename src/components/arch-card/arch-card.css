@@ -1,0 +1,76 @@
+.opine-arch-card {
+  width: 100%;
+  background-color: var(--opine-bg);
+  border: 1px solid var(--opine-border-strong);
+  padding: 1.5rem;
+  color: var(--opine-fg);
+  transition: border-color 150ms ease, background-color 150ms ease, transform 150ms ease;
+}
+
+.opine-arch-card--subtle {
+  background-color: var(--opine-bg-subtle);
+  border-color: var(--opine-border);
+}
+
+.opine-arch-card--elevated {
+  background-color: var(--opine-bg-elevated);
+  border-color: var(--opine-border);
+  box-shadow: var(--opine-shadow);
+}
+
+.opine-arch-card--interactive:hover {
+  border-color: var(--opine-border-strong);
+  transform: translateY(-2px);
+}
+
+.opine-arch-card-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  font-family: var(--opine-mono-font);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--opine-fg-secondary);
+  padding-bottom: 0.75rem;
+  border-bottom: 1px solid var(--opine-border);
+}
+
+.opine-arch-card-body-slot {
+  padding: 1rem 0 1.25rem;
+}
+
+.opine-arch-card-title {
+  margin: 0 0 0.5rem;
+  font-family: var(--opine-serif-font);
+  font-weight: 400;
+  font-size: 1.35rem;
+  line-height: 1.2;
+  color: var(--opine-fg);
+}
+
+.opine-arch-card-description {
+  margin: 0;
+  font-family: var(--opine-sans-font);
+  font-size: 0.85rem;
+  line-height: 1.65;
+  color: var(--opine-fg-secondary);
+}
+
+.opine-arch-card-footer {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-top: 1rem;
+  border-top: 1px solid var(--opine-border);
+}
+
+.opine-arch-card-tag {
+  font-family: var(--opine-mono-font);
+  font-size: 0.68rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--opine-fg-secondary);
+}

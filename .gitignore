@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+.pnpm-store/
+
+# Build outputs
+dist/
+*.tsbuildinfo
+
+# Test & coverage
+coverage/
+
+# Environment & logs
+.env
+.env.*
+*.log
+npm-debug.log*
+
+# Tarballs
+*.tgz
+
+# OS
+.DS_Store
+Thumbs.db

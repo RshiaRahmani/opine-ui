@@ -1,0 +1,106 @@
+{
+  "name": "opine-ui",
+  "components": [
+    {
+      "name": "popup-menu",
+      "title": "Popup Menu",
+      "description": "Customizable contextual popup menu with toggleable built-in presets (Edit, Share, Copy, Report, Delete with inline confirm), monochrome icons, submenus, and custom buttons.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-icons.tsx",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/popup-menu-presets.tsx",
+          "targetName": "popup-menu-presets.tsx"
+        },
+        {
+          "registryPath": "components/popup-menu.tsx",
+          "targetName": "popup-menu.tsx"
+        },
+        {
+          "registryPath": "components/popup-menu.css",
+          "targetName": "popup-menu.css"
+        }
+      ]
+    },
+    {
+      "name": "pixel-button",
+      "title": "Pixel Button",
+      "description": "High-contrast monochrome button with a two-stepped pixel corner notch and stepped hover fill.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/pixel-button.tsx",
+          "targetName": "pixel-button.tsx"
+        },
+        {
+          "registryPath": "components/pixel-button.css",
+          "targetName": "pixel-button.css"
+        }
+      ]
+    },
+    {
+      "name": "command-input",
+      "title": "Command Input",
+      "description": "1px structural search/command input with prefix glyph, clear button, shortcut badge, and status bar.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-icons.tsx",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/command-input.tsx",
+          "targetName": "command-input.tsx"
+        },
+        {
+          "registryPath": "components/command-input.css",
+          "targetName": "command-input.css"
+        }
+      ]
+    },
+    {
+      "name": "arch-card",
+      "title": "Architectural Card",
+      "description": "Zero-radius structural card container with 1px hairline seams, editorial title, and composable slots.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/arch-card.tsx",
+          "targetName": "arch-card.tsx"
+        },
+        {
+          "registryPath": "components/arch-card.css",
+          "targetName": "arch-card.css"
+        }
+      ]
+    },
+    {
+      "name": "mono-badge",
+      "title": "Monochrome Badge",
+      "description": "Crisp monospace status pills, version badges, and live indicator tags.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/mono-badge.tsx",
+          "targetName": "mono-badge.tsx"
+        },
+        {
+          "registryPath": "components/mono-badge.css",
+          "targetName": "mono-badge.css"
+        }
+      ]
+    }
+  ]
+}
