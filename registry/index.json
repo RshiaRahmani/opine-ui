@@ -121,6 +121,100 @@
           "targetName": "mono-badge.css"
         }
       ]
+    },
+    {
+      "name": "data-table",
+      "title": "Data Table",
+      "description": "Grouped/flat data table with animated folder tab (expand/collapse all, bulk actions, no-matches), sorting, column resize/reorder, selection, and card view.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-icons.tsx",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/table-folder-tab.tsx",
+          "targetName": "table-folder-tab.tsx"
+        },
+        {
+          "registryPath": "components/data-table.tsx",
+          "targetName": "data-table.tsx"
+        },
+        {
+          "registryPath": "components/data-table.css",
+          "targetName": "data-table.css"
+        },
+        {
+          "registryPath": "components/popup-menu-presets.tsx",
+          "targetName": "popup-menu-presets.tsx"
+        },
+        {
+          "registryPath": "components/popup-menu.tsx",
+          "targetName": "popup-menu.tsx"
+        },
+        {
+          "registryPath": "components/popup-menu.css",
+          "targetName": "popup-menu.css"
+        }
+      ]
+    },
+    {
+      "name": "tab-switcher",
+      "title": "Tab Switcher",
+      "description": "Accessible tab & segmented switcher with underline, pill, segmented, and track variants, counts, jelly spring feedback, and scrollable drag/wheel support.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/tab-switcher.tsx",
+          "targetName": "tab-switcher.tsx"
+        },
+        {
+          "registryPath": "components/tab-switcher.css",
+          "targetName": "tab-switcher.css"
+        }
+      ]
+    },
+    {
+      "name": "scroll-area",
+      "title": "Scroll Area",
+      "description": "Thin, token-styled cross-browser scrollbar container with vertical/horizontal/both orientations, hidden scrollbar mode, and optional edge fades.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/scroll-area.tsx",
+          "targetName": "scroll-area.tsx"
+        },
+        {
+          "registryPath": "components/scroll-area.css",
+          "targetName": "scroll-area.css"
+        }
+      ]
+    },
+    {
+      "name": "search-palette",
+      "title": "Search Palette",
+      "description": "Global command & search palette (⌘K) with scoped filtering, Tab scope cycling, query highlighting, recent searches, async search, and AI fallback row.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-icons.tsx",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/search-palette.tsx",
+          "targetName": "search-palette.tsx"
+        },
+        {
+          "registryPath": "components/search-palette.css",
+          "targetName": "search-palette.css"
+        }
+      ]
     }
   ]
 }

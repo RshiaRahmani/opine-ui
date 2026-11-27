@@ -1,6 +1,6 @@
 {
   "name": "opine-ui",
-  "version": "0.1.0",
+  "version": "0.2.0",
   "description": "Reusable, customizable React UI components and copy-paste CLI with monochrome architectural design tokens and zero runtime dependencies.",
   "keywords": [
     "react",
@@ -73,6 +73,26 @@
       "import": "./dist/mono-badge.js",
       "require": "./dist/mono-badge.cjs"
     },
+    "./data-table": {
+      "types": "./dist/data-table.d.ts",
+      "import": "./dist/data-table.js",
+      "require": "./dist/data-table.cjs"
+    },
+    "./tab-switcher": {
+      "types": "./dist/tab-switcher.d.ts",
+      "import": "./dist/tab-switcher.js",
+      "require": "./dist/tab-switcher.cjs"
+    },
+    "./scroll-area": {
+      "types": "./dist/scroll-area.d.ts",
+      "import": "./dist/scroll-area.js",
+      "require": "./dist/scroll-area.cjs"
+    },
+    "./search-palette": {
+      "types": "./dist/search-palette.d.ts",
+      "import": "./dist/search-palette.js",
+      "require": "./dist/search-palette.cjs"
+    },
     "./icons": {
       "types": "./dist/icons.d.ts",
       "import": "./dist/icons.js",
@@ -109,6 +129,22 @@
     "./mono-badge.css": {
       "types": "./dist/styles/mono-badge.css.d.ts",
       "default": "./dist/styles/mono-badge.css"
+    },
+    "./data-table.css": {
+      "types": "./dist/styles/data-table.css.d.ts",
+      "default": "./dist/styles/data-table.css"
+    },
+    "./tab-switcher.css": {
+      "types": "./dist/styles/tab-switcher.css.d.ts",
+      "default": "./dist/styles/tab-switcher.css"
+    },
+    "./scroll-area.css": {
+      "types": "./dist/styles/scroll-area.css.d.ts",
+      "default": "./dist/styles/scroll-area.css"
+    },
+    "./search-palette.css": {
+      "types": "./dist/styles/search-palette.css.d.ts",
+      "default": "./dist/styles/search-palette.css"
     },
     "./package.json": "./package.json"
   },

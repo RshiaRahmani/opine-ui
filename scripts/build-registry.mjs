@@ -24,6 +24,8 @@ function rewriteRegistrySource(source, { cssImport, isPopupPresets = false } = {
   let out = source
     .replaceAll("from '../../icons'", "from './opine-icons'")
     .replaceAll("from '../../utils/cn'", "from './opine-cn'")
+    .replaceAll("from '../popup-menu'", "from './popup-menu'")
+    .replaceAll("from './TableFolderTab'", "from './table-folder-tab'")
 
   if (isPopupPresets) {
     return out
@@ -200,6 +202,109 @@ const componentSpecs = [
         src: 'src/components/mono-badge/mono-badge.css',
         dest: 'components/mono-badge.css',
         targetName: 'mono-badge.css',
+      },
+    ],
+  },
+  {
+    name: 'data-table',
+    title: 'Data Table',
+    description:
+      'Grouped/flat data table with animated folder tab (expand/collapse all, bulk actions, no-matches), sorting, column resize/reorder, selection, and card view.',
+    shared: ['opine-cn.ts', 'opine-icons.tsx', 'opine-tokens.css'],
+    files: [
+      {
+        src: 'src/components/data-table/TableFolderTab.tsx',
+        dest: 'components/table-folder-tab.tsx',
+        targetName: 'table-folder-tab.tsx',
+        transform: (s) => rewriteRegistrySource(s),
+      },
+      {
+        src: 'src/components/data-table/DataTable.tsx',
+        dest: 'components/data-table.tsx',
+        targetName: 'data-table.tsx',
+        transform: (s) => rewriteRegistrySource(s, { cssImport: 'data-table.css' }),
+      },
+      {
+        src: 'src/components/data-table/data-table.css',
+        dest: 'components/data-table.css',
+        targetName: 'data-table.css',
+      },
+      {
+        src: 'src/components/popup-menu/presets.tsx',
+        dest: 'components/popup-menu-presets.tsx',
+        targetName: 'popup-menu-presets.tsx',
+        transform: (s) => rewriteRegistrySource(s, { isPopupPresets: true }),
+      },
+      {
+        src: 'src/components/popup-menu/PopupMenu.tsx',
+        dest: 'components/popup-menu.tsx',
+        targetName: 'popup-menu.tsx',
+        transform: (s) => rewriteRegistrySource(s, { cssImport: 'popup-menu.css' }),
+      },
+      {
+        src: 'src/components/popup-menu/popup-menu.css',
+        dest: 'components/popup-menu.css',
+        targetName: 'popup-menu.css',
+      },
+    ],
+  },
+  {
+    name: 'tab-switcher',
+    title: 'Tab Switcher',
+    description:
+      'Accessible tab & segmented switcher with underline, pill, segmented, and track variants, counts, jelly spring feedback, and scrollable drag/wheel support.',
+    shared: ['opine-cn.ts', 'opine-tokens.css'],
+    files: [
+      {
+        src: 'src/components/tab-switcher/TabSwitcher.tsx',
+        dest: 'components/tab-switcher.tsx',
+        targetName: 'tab-switcher.tsx',
+        transform: (s) => rewriteRegistrySource(s, { cssImport: 'tab-switcher.css' }),
+      },
+      {
+        src: 'src/components/tab-switcher/tab-switcher.css',
+        dest: 'components/tab-switcher.css',
+        targetName: 'tab-switcher.css',
+      },
+    ],
+  },
+  {
+    name: 'scroll-area',
+    title: 'Scroll Area',
+    description:
+      'Thin, token-styled cross-browser scrollbar container with vertical/horizontal/both orientations, hidden scrollbar mode, and optional edge fades.',
+    shared: ['opine-cn.ts', 'opine-tokens.css'],
+    files: [
+      {
+        src: 'src/components/scroll-area/ScrollArea.tsx',
+        dest: 'components/scroll-area.tsx',
+        targetName: 'scroll-area.tsx',
+        transform: (s) => rewriteRegistrySource(s, { cssImport: 'scroll-area.css' }),
+      },
+      {
+        src: 'src/components/scroll-area/scroll-area.css',
+        dest: 'components/scroll-area.css',
+        targetName: 'scroll-area.css',
+      },
+    ],
+  },
+  {
+    name: 'search-palette',
+    title: 'Search Palette',
+    description:
+      'Global command & search palette (⌘K) with scoped filtering, Tab scope cycling, query highlighting, recent searches, async search, and AI fallback row.',
+    shared: ['opine-cn.ts', 'opine-icons.tsx', 'opine-tokens.css'],
+    files: [
+      {
+        src: 'src/components/search-palette/SearchPalette.tsx',
+        dest: 'components/search-palette.tsx',
+        targetName: 'search-palette.tsx',
+        transform: (s) => rewriteRegistrySource(s, { cssImport: 'search-palette.css' }),
+      },
+      {
+        src: 'src/components/search-palette/search-palette.css',
+        dest: 'components/search-palette.css',
+        targetName: 'search-palette.css',
       },
     ],
   },

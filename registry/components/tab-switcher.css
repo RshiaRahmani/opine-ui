@@ -1,0 +1,200 @@
+.opine-tabs {
+  display: inline-flex;
+  align-items: center;
+  min-width: 0;
+  font-family: var(--opine-sans-font);
+  color: var(--opine-fg);
+}
+
+.opine-tabs--stretch {
+  display: flex;
+  width: 100%;
+}
+
+.opine-tabs--stretch > .opine-tab-btn {
+  flex: 1;
+  justify-content: center;
+}
+
+.opine-tabs--scrollable {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.opine-tabs--scrollable::-webkit-scrollbar {
+  display: none;
+}
+
+.opine-tabs--dragging,
+.opine-tabs--dragging > .opine-tab-btn {
+  cursor: grabbing !important;
+  user-select: none;
+}
+
+.opine-tabs--underline {
+  gap: 1.125rem;
+  border-bottom: 1px solid var(--opine-border);
+}
+
+.opine-tabs--pill {
+  gap: 0.35rem;
+}
+
+.opine-tabs--segmented {
+  gap: 0.2rem;
+  padding: 0.25rem;
+  border-radius: 8px;
+  background-color: var(--opine-bg-subtle);
+  border: 1px solid var(--opine-border);
+}
+
+.opine-tabs--track {
+  gap: 0.25rem;
+  padding: 0.25rem;
+  border-radius: 9999px;
+  background-color: var(--opine-bg-subtle);
+  border: 1px solid var(--opine-border);
+}
+
+.opine-tab-btn {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+  align-items: center;
+  gap: 0.45rem;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--opine-fg-secondary);
+  font-family: inherit;
+  font-size: 0.84rem;
+  font-weight: 500;
+  white-space: nowrap;
+  cursor: pointer;
+  outline: none;
+  transition: color 140ms ease, background-color 140ms ease, border-color 140ms ease, box-shadow 140ms ease;
+}
+
+.opine-tabs--sm .opine-tab-btn {
+  font-size: 0.75rem;
+  padding: 0.3rem 0.6rem;
+}
+
+.opine-tabs--md .opine-tab-btn {
+  font-size: 0.84rem;
+  padding: 0.42rem 0.78rem;
+}
+
+.opine-tabs--lg .opine-tab-btn {
+  font-size: 0.9rem;
+  padding: 0.55rem 0.95rem;
+}
+
+.opine-tab-btn:hover:not(:disabled) {
+  color: var(--opine-fg);
+}
+
+.opine-tab-btn:focus-visible {
+  outline: 2px solid var(--opine-border-strong);
+  outline-offset: 2px;
+}
+
+.opine-tab-btn:disabled {
+  opacity: 0.45;
+  cursor: not-allowed;
+}
+
+/* Variant: underline */
+.opine-tabs--underline .opine-tab-btn {
+  padding-left: 0.15rem;
+  padding-right: 0.15rem;
+}
+
+.opine-tabs--underline .opine-tab-btn::after {
+  content: '';
+  position: absolute;
+  left: 0;
+  right: 0;
+  bottom: -1px;
+  height: 2px;
+  background-color: var(--opine-fg);
+  opacity: 0;
+  transition: opacity 140ms ease;
+}
+
+.opine-tabs--underline .opine-tab-btn[aria-selected='true'] {
+  color: var(--opine-fg);
+  font-weight: 600;
+}
+
+.opine-tabs--underline .opine-tab-btn[aria-selected='true']::after {
+  opacity: 1;
+}
+
+/* Variant: pill */
+.opine-tabs--pill .opine-tab-btn {
+  border-radius: 9999px;
+}
+
+.opine-tabs--pill .opine-tab-btn:hover:not(:disabled) {
+  background-color: var(--opine-bg-subtle);
+}
+
+.opine-tabs--pill .opine-tab-btn[aria-selected='true'] {
+  background-color: var(--opine-fg);
+  color: var(--opine-bg);
+  font-weight: 600;
+}
+
+/* Variant: segmented */
+.opine-tabs--segmented .opine-tab-btn {
+  border-radius: 6px;
+}
+
+.opine-tabs--segmented .opine-tab-btn[aria-selected='true'] {
+  background-color: var(--opine-bg);
+  color: var(--opine-fg);
+  border-color: var(--opine-border);
+  font-weight: 600;
+}
+
+/* Variant: track */
+.opine-tabs--track .opine-tab-btn {
+  border-radius: 9999px;
+}
+
+.opine-tabs--track .opine-tab-btn[aria-selected='true'] {
+  background-color: var(--opine-bg);
+  color: var(--opine-fg);
+  border-color: var(--opine-border);
+  font-weight: 600;
+  box-shadow: 0 1px 3px rgba(0, 0, 0, 0.08);
+}
+
+.opine-tab-icon {
+  display: inline-flex;
+  align-items: center;
+}
+
+.opine-tab-count {
+  display: inline-grid;
+  place-items: center;
+  min-width: 1.25rem;
+  height: 1.25rem;
+  padding: 0 0.35rem;
+  border-radius: 9999px;
+  font-family: var(--opine-mono-font);
+  font-size: 0.65rem;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  background-color: var(--opine-bg-subtle);
+  border: 1px solid var(--opine-border);
+  color: var(--opine-fg-secondary);
+}
+
+.opine-tabs--pill .opine-tab-btn[aria-selected='true'] .opine-tab-count {
+  background-color: var(--opine-bg);
+  color: var(--opine-fg);
+}

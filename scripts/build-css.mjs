@@ -23,6 +23,10 @@ const components = [
   'command-input',
   'arch-card',
   'mono-badge',
+  'data-table',
+  'tab-switcher',
+  'scroll-area',
+  'search-palette',
 ]
 
 for (const name of components) {

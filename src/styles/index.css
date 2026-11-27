@@ -5,3 +5,7 @@
 @import '../components/command-input/command-input.css';
 @import '../components/arch-card/arch-card.css';
 @import '../components/mono-badge/mono-badge.css';
+@import '../components/data-table/data-table.css';
+@import '../components/tab-switcher/tab-switcher.css';
+@import '../components/scroll-area/scroll-area.css';
+@import '../components/search-palette/search-palette.css';
