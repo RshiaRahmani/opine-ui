@@ -78,6 +78,26 @@ writeReg(
 // Component definitions
 const componentSpecs = [
   {
+    name: 'action-menu',
+    title: 'Action Menu',
+    description:
+      'Opinion Card contextual action popup with Report reason submenu, async submitting/success states, ownership-aware Edit/Delete confirmation, and Profile Share/Block actions.',
+    shared: ['opine-cn.ts', 'opine-icons.tsx', 'opine-tokens.css'],
+    files: [
+      {
+        src: 'src/components/action-menu/ActionMenu.tsx',
+        dest: 'components/action-menu.tsx',
+        targetName: 'action-menu.tsx',
+        transform: (s) => rewriteRegistrySource(s, { cssImport: 'action-menu.css' }),
+      },
+      {
+        src: 'src/components/action-menu/action-menu.css',
+        dest: 'components/action-menu.css',
+        targetName: 'action-menu.css',
+      },
+    ],
+  },
+  {
     name: 'popup-menu',
     title: 'Popup Menu',
     description:

@@ -43,6 +43,11 @@
       "import": "./dist/index.js",
       "require": "./dist/index.cjs"
     },
+    "./action-menu": {
+      "types": "./dist/action-menu.d.ts",
+      "import": "./dist/action-menu.js",
+      "require": "./dist/action-menu.cjs"
+    },
     "./popup-menu": {
       "types": "./dist/popup-menu.d.ts",
       "import": "./dist/popup-menu.js",
@@ -80,6 +85,10 @@
     "./tokens.css": {
       "types": "./dist/tokens.css.d.ts",
       "default": "./dist/tokens.css"
+    },
+    "./action-menu.css": {
+      "types": "./dist/styles/action-menu.css.d.ts",
+      "default": "./dist/styles/action-menu.css"
     },
     "./popup-menu.css": {
       "types": "./dist/styles/popup-menu.css.d.ts",

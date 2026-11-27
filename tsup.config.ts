@@ -4,6 +4,7 @@ export default defineConfig([
   {
     entry: {
       index: 'src/index.ts',
+      'action-menu': 'src/components/action-menu/index.ts',
       'popup-menu': 'src/components/popup-menu/index.ts',
       'pixel-button': 'src/components/pixel-button/index.ts',
       'command-input': 'src/components/command-input/index.ts',

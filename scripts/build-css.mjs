@@ -17,6 +17,7 @@ fs.writeFileSync(path.join(distDir, 'tokens.css'), tokensCss)
 fs.writeFileSync(path.join(distDir, 'tokens.css.d.ts'), 'export {}\n')
 
 const components = [
+  'action-menu',
   'popup-menu',
   'pixel-button',
   'command-input',

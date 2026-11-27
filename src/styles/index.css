@@ -1,4 +1,5 @@
 @import './tokens.css';
+@import '../components/action-menu/action-menu.css';
 @import '../components/popup-menu/popup-menu.css';
 @import '../components/pixel-button/pixel-button.css';
 @import '../components/command-input/command-input.css';

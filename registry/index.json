@@ -2,6 +2,26 @@
   "name": "opine-ui",
   "components": [
     {
+      "name": "action-menu",
+      "title": "Action Menu",
+      "description": "Opinion Card contextual action popup with Report reason submenu, async submitting/success states, ownership-aware Edit/Delete confirmation, and Profile Share/Block actions.",
+      "shared": [
+        "opine-cn.ts",
+        "opine-icons.tsx",
+        "opine-tokens.css"
+      ],
+      "files": [
+        {
+          "registryPath": "components/action-menu.tsx",
+          "targetName": "action-menu.tsx"
+        },
+        {
+          "registryPath": "components/action-menu.css",
+          "targetName": "action-menu.css"
+        }
+      ]
+    },
+    {
       "name": "popup-menu",
       "title": "Popup Menu",
       "description": "Customizable contextual popup menu with toggleable built-in presets (Edit, Share, Copy, Report, Delete with inline confirm), monochrome icons, submenus, and custom buttons.",
